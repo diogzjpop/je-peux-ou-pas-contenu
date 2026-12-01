@@ -1,13 +1,9 @@
 {
- "verifie": "2026-11-15",
+ "verifie": "2026-12-01",
  "sources": {
-  "ansm-ains": {
-   "etat": "inaccessible",
-   "note": "Le site des archives de l’ANSM était temporairement indisponible le 15/11/2026 : le PDF n’a pas pu être relu."
-  },
   "sante-autorises": {
    "etat": "a_verifier",
-   "note": "Divergences connues avec l’appli : jambon blanc classé « autorisé » et soja « 1 fois par jour en petite quantité » (l’appli reste prudente)."
+   "note": "La page classe « Jambon blanc, viandes et poissons bien cuits » en autorisés, dit « les aliments à base de soja maximum 1 fois par jour en petite quantité », autorise les « fromages au lait pasteurisé sans croûte » et range le merlan parmi les « poissons trop chargés en mercure (espadon, merlan, siki…) », alors que l’appli déconseille jambon blanc et soja, reste stricte sur les fromages et conseille le merlan."
   }
  }
 }
