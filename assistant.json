@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-11-15",
+ "maj": "2026-12-01",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -77,15 +77,16 @@
     "fromage a croute lavee"
    ],
    "titre": "Fromages à pâte molle et à croûte (camembert, brie, munster…)",
-   "texte": "À éviter, même pasteurisés : la croûte fleurie ou lavée favorise la listéria.",
+   "texte": "🇫🇷 En France (Santé publique France) : à éviter, même pasteurisés. La croûte fleurie ou lavée favorise la listéria.",
    "risque": "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né. Elle peut toucher le bébé même si tu n’as aucun symptôme.",
-   "astuce": "Selon le NHS britannique, ils ne sont acceptables que s’ils sont bien cuits (jamais froids ni tièdes). Retire toujours la croûte. En cas de doute, ne le mange pas.",
+   "astuce": "Retire toujours la croûte. En cas de doute, ne le mange pas.",
    "alternative": "Emmental, comté, gruyère, parmesan, beaufort : autorisés, même au lait cru.",
    "src": [
     "spf-eviter",
     "sante-autorises",
     "nhs"
-   ]
+   ],
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : acceptables seulement s’ils sont bien cuits et fumants (jamais froids ni tièdes). L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "fort",
@@ -100,14 +101,14 @@
     "persille"
    ],
    "titre": "Fromages persillés (roquefort, bleu, gorgonzola…)",
-   "texte": "À éviter, même pasteurisés.",
+   "texte": "🇫🇷 En France (Santé publique France) : à éviter, même pasteurisés.",
    "risque": "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né. Elle peut toucher le bébé même si tu n’as aucun symptôme.",
-   "astuce": "En sauce ou en gratin, ils ne sont acceptables que bien cuits (NHS). Sinon, évite.",
    "alternative": "Fromage à pâte pressée cuite : comté, emmental, parmesan.",
    "src": [
     "spf-eviter",
     "nhs"
-   ]
+   ],
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : acceptables seulement bien cuits, en sauce ou en gratin. L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "deconseille",
@@ -328,7 +329,7 @@
    "famille": "viande"
   },
   {
-   "niveau": "deconseille",
+   "niveau": "fort",
    "noms": [
     "jambon",
     "jambon blanc",
@@ -344,16 +345,17 @@
     "jambon beurre"
    ],
    "titre": "Jambon blanc et charcuteries cuites vendues au froid",
-   "texte": "Les sources ne s’accordent pas : Santé.fr (mpedia) autorise le jambon blanc bien cuit, mais la listéria peut se développer sur les tranches vendues au froid. Par précaution, l’appli le déconseille. S’il est chauffé jusqu’à devenir fumant, le risque est bien moindre (FoodSafety.gov).",
+   "texte": "🇫🇷 En France (Santé publique France) : à éviter, comme les autres charcuteries cuites vendues au froid : la listéria peut se développer sur les tranches. Une autre source française (mpedia) autorise le jambon blanc bien cuit, mais l’appli suit l’avis le plus prudent.",
    "risque": "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né. Elle peut toucher le bébé même si tu n’as aucun symptôme.",
-   "astuce": "Dans un croque-monsieur très chaud ou une pizza sortie du four, il est chauffé à cœur : le risque est bien moindre. Dans le doute, demande conseil à ton médecin ou à ta sage-femme.",
+   "astuce": "Dans le doute, demande conseil à ton médecin ou à ta sage-femme.",
    "alternative": "Poulet ou dinde cuits à la maison et mangés chauds ou froids dans la journée.",
    "src": [
     "spf-eviter",
     "sante-autorises",
     "foodsafety"
    ],
-   "famille": "viande"
+   "famille": "viande",
+   "attention": "🇺🇸 Aux États-Unis (FoodSafety.gov) : acceptable seulement réchauffé jusqu’à être fumant (74 °C), par exemple dans un croque-monsieur très chaud ou une pizza sortie du four."
   },
   {
    "niveau": "fort",
@@ -439,7 +441,7 @@
    "famille": "viande"
   },
   {
-   "niveau": "limiter",
+   "niveau": "deconseille",
    "noms": [
     "foie",
     "foie de veau",
@@ -451,13 +453,14 @@
     "terrine de foie"
    ],
    "titre": "Foie et abats",
-   "texte": "À limiter : très riches en vitamine A.",
+   "texte": "🇫🇷 En France (Santé publique France) : à limiter autant que possible, très riches en vitamine A.",
    "risque": "Un excès de vitamine A peut nuire au bébé, et le foie en contient beaucoup.",
    "alternative": "Viande rouge ou volaille bien cuites pour le fer.",
    "src": [
     "spf-precautions",
     "nhs"
-   ]
+   ],
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : le foie et les produits à base de foie sont à éviter complètement. L’appli suit cet avis, plus prudent."
   },
   {
    "niveau": "fort",
@@ -711,7 +714,7 @@
     "perche"
    ],
    "titre": "Thon et poissons prédateurs",
-   "texte": "À limiter : ils accumulent du mercure, y compris le thon en boîte. Varie les espèces.",
+   "texte": "🇫🇷 En France (Anses) : à limiter, ils accumulent du mercure, y compris le thon en boîte. Varie les espèces.",
    "risque": "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse.",
    "alternative": "Saumon, cabillaud, colin, merlu, sardines, maquereau cuits.",
    "src": [
@@ -719,10 +722,11 @@
     "fda-fish",
     "nhs"
    ],
-   "famille": "poisson"
+   "famille": "poisson",
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : 4 boîtes ou 2 steaks de thon par semaine au maximum. 🇺🇸 Aux États-Unis (FDA) : le thon obèse (patudo) est à éviter."
   },
   {
-   "niveau": "limiter",
+   "niveau": "deconseille",
    "noms": [
     "anguille",
     "carpe",
@@ -734,7 +738,7 @@
     "poisson d eau douce"
    ],
    "titre": "Poissons d’eau douce prédateurs (anguille, carpe, silure…)",
-   "texte": "À limiter très fortement : Santé.fr indique au plus 1 fois tous les 2 mois, voire une abstention.",
+   "texte": "🇫🇷 En France (Anses) : au plus 1 fois tous les 2 mois, voire pas du tout. Par précaution, l’appli les déconseille.",
    "risque": "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse.",
    "alternative": "Saumon, cabillaud, colin, merlu ou sardines cuits.",
    "src": [
@@ -766,6 +770,49 @@
     "nhs"
    ],
    "famille": "poisson"
+  },
+  {
+   "niveau": "deconseille",
+   "noms": [
+    "merlan",
+    "filet de merlan",
+    "merlan frit",
+    "merlan en colere"
+   ],
+   "titre": "Merlan",
+   "texte": "🇫🇷 En France (Santé publique France) : le merlan fait partie des poissons à favoriser, bien cuit. Une autre source française (mpedia) le classe parmi les poissons trop chargés en mercure : par précaution, l’appli le déconseille.",
+   "risque": "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse.",
+   "alternative": "Cabillaud, colin, sole, saumon ou sardines cuits.",
+   "src": [
+    "spf-eviter",
+    "sante-autorises"
+   ],
+   "famille": "poisson"
+  },
+  {
+   "niveau": "deconseille",
+   "noms": [
+    "thon obese",
+    "patudo",
+    "thon patudo",
+    "roi maquereau",
+    "thazard",
+    "hoplostete",
+    "hoplostete rouge",
+    "empereur",
+    "poisson empereur",
+    "tile",
+    "tilefish"
+   ],
+   "titre": "Thon obèse, roi maquereau, empereur, tile",
+   "texte": "🇫🇷 En France : pas de consigne particulière pour ces espèces dans nos sources. Par précaution, l’appli suit l’avis américain.",
+   "risque": "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse.",
+   "alternative": "Saumon, cabillaud, colin ou sardines cuits.",
+   "src": [
+    "fda-fish"
+   ],
+   "famille": "poisson",
+   "attention": "🇺🇸 Aux États-Unis (FDA) : à éviter, ces poissons sont parmi les plus chargés en mercure."
   },
   {
    "niveau": "fort",
@@ -1255,7 +1302,7 @@
     "steak de soja"
    ],
    "titre": "Soja et produits à base de soja (tofu, sauce soja, miso…)",
-   "texte": "À éviter par précaution pendant la grossesse (phytoœstrogènes). Santé publique France recommande de ne pas en consommer, et Santé.fr (mpedia) tolère au plus une petite portion par jour : l’appli reste prudente.",
+   "texte": "🇫🇷 En France (Santé publique France) : à éviter par précaution pendant la grossesse (phytoœstrogènes). Une autre source française (mpedia) tolère au plus une petite portion par jour : l’appli reste prudente.",
    "risque": "Pas de risque chiffré dans nos sources : c’est une précaution (phytoœstrogènes).",
    "alternative": "Lait d’avoine ou de riz, légumineuses (lentilles, pois chiches).",
    "src": [
@@ -1523,13 +1570,14 @@
     "cafe decafeine"
    ],
    "titre": "Café",
-   "texte": "Autorisé avec modération : environ 3 tasses par jour au maximum, toutes sources de caféine confondues (café, thé, sodas, chocolat). Le décaféiné reste possible.",
+   "texte": "🇫🇷 En France (Santé publique France) : 3 tasses de café par jour au maximum. Le décaféiné reste possible.",
    "risque": "Trop de caféine est associée à un risque plus élevé de retard de croissance et de fausse couche.",
    "src": [
     "spf-precautions",
     "efsa",
     "nhs"
-   ]
+   ],
+   "attention": "🇪🇺 En Europe (EFSA) et 🇬🇧 au Royaume-Uni (NHS) : 200 mg de caféine par jour au maximum, toutes sources confondues (café, thé, sodas, chocolat), soit environ 2 tasses de café. L’appli suit cet avis, plus prudent."
   },
   {
    "niveau": "info",
@@ -1543,12 +1591,13 @@
     "boisson au the"
    ],
    "titre": "Thé",
-   "texte": "Autorisé avec modération : le thé contient de la caféine, en général moins qu’un café par tasse. Compte-le dans ton total quotidien (environ 3 tasses de café, ou 200 mg de caféine).",
+   "texte": "Autorisé avec modération : le thé contient de la caféine, en général moins qu’un café par tasse. 🇫🇷 En France (Santé publique France) : compte-le dans tes 3 tasses par jour au maximum.",
    "src": [
     "efsa",
     "nhs",
     "spf-precautions"
-   ]
+   ],
+   "attention": "🇪🇺 En Europe (EFSA) et 🇬🇧 au Royaume-Uni (NHS) : 200 mg de caféine par jour au maximum, toutes sources confondues (une tasse de thé ≈ 75 mg). L’appli suit cet avis, plus prudent."
   },
   {
    "niveau": "limiter",

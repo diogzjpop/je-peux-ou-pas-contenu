@@ -301,8 +301,16 @@
      "lignes": [
       [
        "fort",
-       "Lait cru et fromages au lait cru, fromages à pâte molle à croûte fleurie ou lavée (camembert, brie, munster, pont-l’évêque), bleus, reblochon, morbier : à oublier pendant les 9 mois (risque de listériose).",
+       "🇫🇷 En France (Santé publique France) : lait cru et fromages au lait cru, fromages à pâte molle à croûte fleurie ou lavée (camembert, brie, munster, pont-l’évêque), bleus, reblochon, morbier, à oublier pendant les 9 mois, même pasteurisés (risque de listériose).",
        "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, faible poids de naissance, infection grave du nouveau-né (méningite). Elle peut toucher le bébé même si tu n’as aucun symptôme."
+      ],
+      [
+       "info",
+       "🇬🇧 Au Royaume-Uni (NHS) : les fromages pasteurisés sont acceptés, mais le brie, le camembert et les bleus doivent être bien cuits. L’appli suit l’avis français, plus prudent."
+      ],
+      [
+       "info",
+       "🇺🇸 Aux États-Unis (FoodSafety.gov) : les fromages pasteurisés sont acceptés. L’appli suit l’avis français, plus prudent."
       ],
       [
        "deconseille",
@@ -316,10 +324,6 @@
       [
        "faire",
        "Enlève toujours la croûte des fromages."
-      ],
-      [
-       "info",
-       "Les règles varient selon les pays : 🇬🇧 le NHS britannique accepte les fromages pasteurisés mais demande de bien cuire brie et camembert, et 🇺🇸 les agences américaines acceptent les fromages pasteurisés. 🇫🇷 La France est plus stricte, et l’appli suit les recommandations françaises."
       ]
      ]
     },
@@ -343,13 +347,25 @@
       ],
       [
        "fort",
-       "Jambon blanc du commerce : à éviter (source : 🇫🇷 France, Santé publique France). Une autre source française, mpedia, l’autorise bien cuit.",
+       "🇫🇷 En France (Santé publique France) : jambon blanc du commerce, à éviter comme les autres charcuteries cuites vendues au froid.",
        "Certaines charcuteries peuvent contenir de la listéria (listériose : voir plus haut)."
       ],
       [
+       "info",
+       "🇫🇷 Une autre source française (mpedia) l’autorise bien cuit. 🇺🇸 Aux États-Unis (FoodSafety.gov), il est accepté seulement réchauffé jusqu’à être fumant (74 °C)."
+      ],
+      [
        "deconseille",
-       "Foie et produits à base de foie : à éviter, excès de vitamine A (source : 🇬🇧 Royaume-Uni, NHS). En 🇫🇷 France, Santé publique France conseille de les limiter autant que possible.",
+       "Foie et produits à base de foie : à éviter par précaution (excès de vitamine A).",
        "L’excès de vitamine A peut nuire au bébé, et le foie en contient beaucoup."
+      ],
+      [
+       "limiter",
+       "🇫🇷 En France (Santé publique France) : à limiter autant que possible."
+      ],
+      [
+       "deconseille",
+       "🇬🇧 Au Royaume-Uni (NHS) : à éviter complètement. L’appli suit cet avis, plus prudent."
       ],
       [
        "ok",
@@ -377,23 +393,35 @@
       ],
       [
        "deconseille",
-       "Anguille : à éviter (source : 🇫🇷 France, Anses, qui conseille au plus 1 fois tous les 2 mois, voire de s’abstenir complètement).",
+       "🇫🇷 En France (Anses) : anguille à éviter (au plus 1 fois tous les 2 mois, voire pas du tout).",
        "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
       ],
       [
        "deconseille",
-       "Merlan : à éviter par précaution (source : 🇫🇷 France, mpedia, qui le classe parmi les poissons trop chargés en mercure). Santé publique France le classe au contraire parmi les poissons à favoriser.",
+       "Merlan : à éviter par précaution.",
        "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
       ],
       [
+       "info",
+       "🇫🇷 En France (Santé publique France) : le merlan fait partie des poissons à favoriser, bien cuit."
+      ],
+      [
        "deconseille",
-       "Thon obèse (patudo), roi maquereau (thazard), hoplostète rouge (empereur) et tile du golfe du Mexique : à éviter (source : 🇺🇸 États-Unis, FDA).",
+       "🇫🇷 Une autre source française (mpedia) le classe parmi les poissons trop chargés en mercure. L’appli suit cet avis, plus prudent."
+      ],
+      [
+       "deconseille",
+       "🇺🇸 Aux États-Unis (FDA) : thon obèse (patudo), roi maquereau (thazard), hoplostète rouge (empereur) et tile du golfe du Mexique, à éviter (mercure). Pas de consigne française pour ces espèces.",
        "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
       ],
       [
        "limiter",
-       "Thon (même en conserve), lotte, bar, dorade, raie : à limiter. Varie les espèces.",
+       "🇫🇷 En France (Anses) : thon (même en conserve), lotte, bar, dorade, raie, à limiter. Varie les espèces.",
        "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
+      ],
+      [
+       "info",
+       "🇬🇧 Au Royaume-Uni (NHS) : thon limité à 4 boîtes ou 2 steaks par semaine, poisson gras à 2 portions par semaine."
       ],
       [
        "fort",
@@ -403,10 +431,6 @@
       [
        "ok",
        "À favoriser, bien cuits : colin, cabillaud, saumon, sardine, maquereau, hareng, truite, sole."
-      ],
-      [
-       "info",
-       "Le NHS britannique limite le thon à 4 boîtes ou 2 steaks par semaine, et le poisson gras à 2 portions par semaine."
       ]
      ]
     },
@@ -454,11 +478,15 @@
       ],
       [
        "limiter",
-       "Caféine : 200 mg par jour au maximum, toutes sources confondues (café, thé, sodas, boissons énergisantes), soit environ 2 tasses de café (sources : 🇪🇺 Europe, EFSA ; 🇬🇧 Royaume-Uni, NHS)."
+       "Caféine : 200 mg par jour au maximum, toutes sources confondues (café, thé, sodas, boissons énergisantes), soit environ 2 tasses de café."
       ],
       [
-       "info",
-       "En 🇫🇷 France, la limite indiquée est de 3 tasses de café par jour : l’appli retient la limite européenne, plus prudente. Le NHS compte environ 100 mg pour une tasse de café instantané, 75 mg pour une tasse de thé, 40 mg pour une canette de cola."
+       "limiter",
+       "🇫🇷 En France (Santé publique France) : 3 tasses de café par jour au maximum."
+      ],
+      [
+       "limiter",
+       "🇪🇺 En Europe (EFSA) et 🇬🇧 au Royaume-Uni (NHS) : 200 mg de caféine par jour au maximum. L’appli suit cet avis, plus prudent. Le NHS compte environ 100 mg pour une tasse de café instantané, 75 mg pour une tasse de thé, 40 mg pour une canette de cola."
       ]
      ]
     },
@@ -472,8 +500,12 @@
      "lignes": [
       [
        "deconseille",
-       "Par précaution, ne consomme pas de soja ni de produits à base de soja (tofu, boisson au soja, desserts au soja), ni de compléments à base de soja (source : 🇫🇷 France, Santé publique France). La sauce soja est tolérée de temps en temps. Une autre source française, mpedia, tolère le soja 1 fois par jour en petite quantité.",
+       "🇫🇷 En France (Santé publique France) : par précaution, ne consomme pas de soja ni de produits à base de soja (tofu, boisson au soja, desserts au soja), ni de compléments à base de soja. La sauce soja est tolérée de temps en temps.",
        "Les sources ne chiffrent pas de risque : c’est une précaution (phytoœstrogènes)."
+      ],
+      [
+       "info",
+       "🇫🇷 Une autre source française (mpedia) tolère le soja 1 fois par jour en petite quantité. L’appli suit l’avis le plus prudent."
       ]
      ]
     },
