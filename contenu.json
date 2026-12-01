@@ -319,7 +319,7 @@
       ],
       [
        "info",
-       "Les règles varient selon les pays : le NHS britannique accepte les fromages pasteurisés mais demande de bien cuire brie et camembert, et les agences américaines acceptent les fromages pasteurisés. La France est plus stricte, et l’appli suit les recommandations françaises."
+       "Les règles varient selon les pays : 🇬🇧 le NHS britannique accepte les fromages pasteurisés mais demande de bien cuire brie et camembert, et 🇺🇸 les agences américaines acceptent les fromages pasteurisés. 🇫🇷 La France est plus stricte, et l’appli suit les recommandations françaises."
       ]
      ]
     },
@@ -343,12 +343,12 @@
       ],
       [
        "fort",
-       "Jambon blanc du commerce : à éviter. Santé publique France le déconseille, même si d’autres sources l’autorisent bien cuit.",
+       "Jambon blanc du commerce : à éviter (source : 🇫🇷 France, Santé publique France). Une autre source française, mpedia, l’autorise bien cuit.",
        "Certaines charcuteries peuvent contenir de la listéria (listériose : voir plus haut)."
       ],
       [
        "deconseille",
-       "Foie et produits à base de foie : à éviter (excès de vitamine A). Le NHS britannique conseille de les éviter, les sources françaises de les limiter.",
+       "Foie et produits à base de foie : à éviter, excès de vitamine A (source : 🇬🇧 Royaume-Uni, NHS). En 🇫🇷 France, Santé publique France conseille de les limiter autant que possible.",
        "L’excès de vitamine A peut nuire au bébé, et le foie en contient beaucoup."
       ],
       [
@@ -377,7 +377,17 @@
       ],
       [
        "deconseille",
-       "Anguille, merlan, thon obèse (patudo), roi maquereau (thazard), hoplostète rouge (empereur) et tile du golfe du Mexique : à éviter par précaution. Une source au moins le recommande (Anses pour l’anguille, mpedia pour le merlan, FDA américaine pour les autres).",
+       "Anguille : à éviter (source : 🇫🇷 France, Anses, qui conseille au plus 1 fois tous les 2 mois, voire de s’abstenir complètement).",
+       "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
+      ],
+      [
+       "deconseille",
+       "Merlan : à éviter par précaution (source : 🇫🇷 France, mpedia, qui le classe parmi les poissons trop chargés en mercure). Santé publique France le classe au contraire parmi les poissons à favoriser.",
+       "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
+      ],
+      [
+       "deconseille",
+       "Thon obèse (patudo), roi maquereau (thazard), hoplostète rouge (empereur) et tile du golfe du Mexique : à éviter (source : 🇺🇸 États-Unis, FDA).",
        "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
       ],
       [
@@ -444,11 +454,11 @@
       ],
       [
        "limiter",
-       "Caféine : 200 mg par jour au maximum, toutes sources confondues (café, thé, sodas, boissons énergisantes), soit environ 2 tasses de café."
+       "Caféine : 200 mg par jour au maximum, toutes sources confondues (café, thé, sodas, boissons énergisantes), soit environ 2 tasses de café (sources : 🇪🇺 Europe, EFSA ; 🇬🇧 Royaume-Uni, NHS)."
       ],
       [
        "info",
-       "La limite de 200 mg est celle de l’EFSA (Europe) et du NHS (Royaume-Uni), plus prudente que les 3 tasses de café par jour indiquées en France. Le NHS compte environ 100 mg pour une tasse de café instantané, 75 mg pour une tasse de thé, 40 mg pour une canette de cola."
+       "En 🇫🇷 France, la limite indiquée est de 3 tasses de café par jour : l’appli retient la limite européenne, plus prudente. Le NHS compte environ 100 mg pour une tasse de café instantané, 75 mg pour une tasse de thé, 40 mg pour une canette de cola."
       ]
      ]
     },
@@ -462,7 +472,7 @@
      "lignes": [
       [
        "deconseille",
-       "Par précaution, ne consomme pas de soja ni de produits à base de soja (tofu, boisson au soja, desserts au soja), ni de compléments à base de soja. La sauce soja est tolérée de temps en temps.",
+       "Par précaution, ne consomme pas de soja ni de produits à base de soja (tofu, boisson au soja, desserts au soja), ni de compléments à base de soja (source : 🇫🇷 France, Santé publique France). La sauce soja est tolérée de temps en temps. Une autre source française, mpedia, tolère le soja 1 fois par jour en petite quantité.",
        "Les sources ne chiffrent pas de risque : c’est une précaution (phytoœstrogènes)."
       ]
      ]
