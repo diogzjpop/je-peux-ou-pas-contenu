@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-11-15",
+ "maj": "2026-12-01",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -342,13 +342,13 @@
        "Listériose (fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né). Saucisson et jambon secs : aussi salmonellose, qui peut être très sévère chez la femme enceinte."
       ],
       [
-       "deconseille",
-       "Jambon blanc du commerce : les sources ne s’accordent pas (certaines l’autorisent bien cuit). Par précaution, l’appli le signale : demande conseil à ton médecin ou à ta sage-femme.",
+       "fort",
+       "Jambon blanc du commerce : à éviter. Santé publique France le déconseille, même si d’autres sources l’autorisent bien cuit.",
        "Certaines charcuteries peuvent contenir de la listéria (listériose : voir plus haut)."
       ],
       [
-       "limiter",
-       "Foie et produits à base de foie : limite-les autant que possible (excès de vitamine A). Le NHS britannique conseille de les éviter.",
+       "deconseille",
+       "Foie et produits à base de foie : à éviter (excès de vitamine A). Le NHS britannique conseille de les éviter, les sources françaises de les limiter.",
        "L’excès de vitamine A peut nuire au bébé, et le foie en contient beaucoup."
       ],
       [
@@ -376,8 +376,13 @@
        "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
       ],
       [
+       "deconseille",
+       "Anguille, merlan, thon obèse (patudo), roi maquereau (thazard), hoplostète rouge (empereur) et tile du golfe du Mexique : à éviter par précaution. Une source au moins le recommande (Anses pour l’anguille, mpedia pour le merlan, FDA américaine pour les autres).",
+       "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
+      ],
+      [
        "limiter",
-       "Thon (même en conserve), anguille, lotte, bar, dorade, raie : à limiter. Varie les espèces.",
+       "Thon (même en conserve), lotte, bar, dorade, raie : à limiter. Varie les espèces.",
        "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
       ],
       [
@@ -387,11 +392,11 @@
       ],
       [
        "ok",
-       "À favoriser, bien cuits : colin, cabillaud, saumon, sardine, maquereau, hareng, truite, merlan, sole."
+       "À favoriser, bien cuits : colin, cabillaud, saumon, sardine, maquereau, hareng, truite, sole."
       ],
       [
        "info",
-       "À l’étranger, la FDA américaine déconseille aussi le requin, l’espadon, le marlin, le thon obèse, l’hoplostète rouge et le roi maquereau. Le NHS limite le thon à 4 boîtes ou 2 steaks par semaine, et le poisson gras à 2 portions par semaine."
+       "Le NHS britannique limite le thon à 4 boîtes ou 2 steaks par semaine, et le poisson gras à 2 portions par semaine."
       ]
      ]
     },
@@ -439,11 +444,11 @@
       ],
       [
        "limiter",
-       "Caféine : 3 tasses de café par jour au maximum en France, thé, sodas et boissons énergisantes compris."
+       "Caféine : 200 mg par jour au maximum, toutes sources confondues (café, thé, sodas, boissons énergisantes), soit environ 2 tasses de café."
       ],
       [
-       "limiter",
-       "Par prudence, l’EFSA (Europe) et le NHS (Royaume-Uni) retiennent une limite de 200 mg de caféine par jour, toutes sources confondues. Le NHS compte environ 100 mg pour une tasse de café instantané, 75 mg pour une tasse de thé, 40 mg pour une canette de cola."
+       "info",
+       "La limite de 200 mg est celle de l’EFSA (Europe) et du NHS (Royaume-Uni), plus prudente que les 3 tasses de café par jour indiquées en France. Le NHS compte environ 100 mg pour une tasse de café instantané, 75 mg pour une tasse de thé, 40 mg pour une canette de cola."
       ]
      ]
     },
@@ -528,7 +533,7 @@
       ],
       [
        "faire",
-       "Poisson : 2 fois par semaine, dont 1 poisson maigre (cabillaud, merlan, sole) et 1 poisson gras (maquereau, sardine, saumon)."
+       "Poisson : 2 fois par semaine, dont 1 poisson maigre (cabillaud, colin, sole) et 1 poisson gras (maquereau, sardine, saumon)."
       ],
       [
        "faire",

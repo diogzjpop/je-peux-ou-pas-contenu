@@ -1,9 +1,4 @@
 {
  "verifie": "2026-12-01",
- "sources": {
-  "sante-autorises": {
-   "etat": "a_verifier",
-   "note": "La page classe « Jambon blanc, viandes et poissons bien cuits » en autorisés, dit « les aliments à base de soja maximum 1 fois par jour en petite quantité », autorise les « fromages au lait pasteurisé sans croûte » et range le merlan parmi les « poissons trop chargés en mercure (espadon, merlan, siki…) », alors que l’appli déconseille jambon blanc et soja, reste stricte sur les fromages et conseille le merlan."
-  }
- }
+ "sources": {}
 }
