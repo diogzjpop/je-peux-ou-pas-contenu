@@ -1,4 +1,9 @@
 {
- "verifie": "2026-12-01",
- "sources": {}
+ "verifie": "2026-12-02",
+ "sources": {
+  "ansm-ains": {
+   "etat": "inaccessible",
+   "note": "Le site des archives de l’ANSM affiche « Le site des archives de l’ANSM est temporairement indisponible » : la lettre de 2009 n’a pas pu être relue (la page ANSM « ansm », relue aujourd’hui, confirme bien « formellement contre-indiqués à partir du 6ème mois »)."
+  }
+ }
 }

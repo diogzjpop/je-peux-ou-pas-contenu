@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -317,7 +317,7 @@
     "figatelli"
    ],
    "titre": "Charcuterie crue ou sèche (saucisson, jambon cru, chorizo…)",
-   "texte": "Fortement déconseillée : listériose, toxoplasmose et salmonellose.",
+   "texte": "🇫🇷 En France (Santé publique France) : fortement déconseillée : listériose, toxoplasmose et salmonellose.",
    "risque": "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né. Elle peut toucher le bébé même si tu n’as aucun symptôme. Salmonellose : infection parfois très sévère chez la femme enceinte (fièvre, diarrhée, vomissements).",
    "astuce": "Sur une pizza bien chaude ou dans un plat cuit à cœur, le risque baisse nettement (NHS). En cas de doute, retire-la.",
    "alternative": "Poulet ou dinde rôtis servis chauds, œuf dur, légumes.",
@@ -326,7 +326,8 @@
     "nhs",
     "foodsafety"
    ],
-   "famille": "viande"
+   "famille": "viande",
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : acceptée seulement cuite jusqu’à être fumante. L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "fort",
@@ -375,7 +376,7 @@
     "andouille"
    ],
    "titre": "Pâtés, rillettes, foie gras, produits en gelée",
-   "texte": "Fortement déconseillés : listériose.",
+   "texte": "🇫🇷 En France (Santé publique France) : fortement déconseillés : listériose.",
    "risque": "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né. Elle peut toucher le bébé même si tu n’as aucun symptôme.",
    "alternative": "Légumes crus lavés, œuf dur, fromage pâte pressée cuite.",
    "src": [
@@ -383,7 +384,8 @@
     "spf-precautions",
     "nhs"
    ],
-   "famille": "viande"
+   "famille": "viande",
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : le pâté de viande est accepté s’il est gardé au frais et mangé avant la date limite. L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "ok",

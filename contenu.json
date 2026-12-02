@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -342,8 +342,12 @@
      "lignes": [
       [
        "fort",
-       "Rillettes, pâtés, foie gras, produits en gelée, saucisson sec, jambon sec ou cru : risque de listéria.",
+       "🇫🇷 En France (Santé publique France) : rillettes, pâtés, foie gras, produits en gelée, saucisson sec, jambon sec ou cru, à éviter : risque de listéria.",
        "Listériose (fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né). Saucisson et jambon secs : aussi salmonellose, qui peut être très sévère chez la femme enceinte."
+      ],
+      [
+       "info",
+       "🇬🇧 Au Royaume-Uni (NHS) : le pâté de viande est accepté s’il est gardé au frais et mangé avant la date limite, la charcuterie sèche (salami, chorizo) seulement cuite jusqu’à être fumante. L’appli suit l’avis français, plus prudent."
       ],
       [
        "fort",
@@ -352,7 +356,7 @@
       ],
       [
        "info",
-       "🇫🇷 Une autre source française (mpedia) l’autorise bien cuit. 🇺🇸 Aux États-Unis (FoodSafety.gov), il est accepté seulement réchauffé jusqu’à être fumant (74 °C)."
+       "🇫🇷 Une autre source française (mpedia) l’autorise bien cuit. 🇬🇧 Au Royaume-Uni (NHS), il est accepté s’il est gardé au frais et mangé avant la date limite. 🇺🇸 Aux États-Unis (FoodSafety.gov), il est accepté seulement réchauffé jusqu’à être fumant (74 °C). L’appli suit l’avis français, plus prudent."
       ],
       [
        "deconseille",
