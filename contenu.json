@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -158,7 +158,7 @@
    "titre": "Foods to avoid in pregnancy (aliments à éviter pendant la grossesse)",
    "org": "NHS, service de santé public du Royaume-Uni",
    "date": "relue le 15/06/2026",
-   "url": "https://www.nhs.uk/conditions/pregnancy-and-baby/foods-to-avoid-pregnant/"
+   "url": "https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/"
   },
   "foodsafety": {
    "zone": "INT",
@@ -319,7 +319,7 @@
       ],
       [
        "ok",
-       "Fromages à pâte pressée cuite (comté, emmental, gruyère, parmesan, beaufort), fromages fondus à tartiner et fromages cuits dans un plat (gratin, quiche)."
+       "Fromages à pâte pressée cuite (comté, emmental, gruyère, parmesan, beaufort), tels quels ou cuits dans un plat (gratin, quiche), et fromages fondus à tartiner."
       ],
       [
        "faire",

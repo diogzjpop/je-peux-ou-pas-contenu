@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -121,13 +121,14 @@
     "fromage de chevre"
    ],
    "titre": "Fromage de chèvre",
-   "texte": "Le chèvre à croûte fleurie est à éviter. Sur une salade, il n’est acceptable que très chaud et fondant à cœur, au lait pasteurisé, sans la croûte.",
+   "texte": "🇫🇷 En France (Santé publique France) : le chèvre à croûte fleurie est à éviter, comme les autres fromages à pâte molle.",
    "risque": "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né. Elle peut toucher le bébé même si tu n’as aucun symptôme.",
    "alternative": "Demande une salade sans chèvre, ou avec du comté ou de l’emmental.",
    "src": [
     "spf-eviter",
     "nhs"
-   ]
+   ],
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : le chèvre pasteurisé sans croûte blanche est accepté, et le chèvre à croûte blanche seulement bien cuit, jusqu’à être fumant. L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "info",
@@ -1115,12 +1116,13 @@
     "croziflette"
    ],
    "titre": "Raclette et tartiflette",
-   "texte": "Le fromage bien fondu et chaud est acceptable au lait pasteurisé. La charcuterie crue ou froide qui l’accompagne est à écarter. Le reblochon de la tartiflette est déconseillé, sauf bouillant à cœur et sans croûte.",
+   "texte": "🇫🇷 En France (Santé publique France) : le reblochon de la tartiflette est à éviter, même pasteurisé. Le fromage à raclette bien fondu et chaud est acceptable au lait pasteurisé. La charcuterie crue ou froide qui l’accompagne est à écarter.",
    "alternative": "Pommes de terre, légumes, poulet cuit, fromage à raclette pasteurisé bien fondu.",
    "src": [
     "spf-eviter",
     "nhs"
-   ]
+   ],
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : tout fromage cuit jusqu’à être fumant, même à pâte molle, est accepté. L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "info",

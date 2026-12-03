@@ -1,9 +1,9 @@
 {
- "verifie": "2026-12-02",
+ "verifie": "2026-12-03",
  "sources": {
-  "ansm-ains": {
+  "spf-suivi": {
    "etat": "inaccessible",
-   "note": "Le site des archives de l’ANSM affiche « Le site des archives de l’ANSM est temporairement indisponible » : la lettre de 2009 n’a pas pu être relue (la page ANSM « ansm », relue aujourd’hui, confirme bien « formellement contre-indiqués à partir du 6ème mois »)."
+   "note": "La page sante.fr/node/1871321 apparaît bien dans la recherche, mais elle renvoie une erreur serveur à chaque tentative : le calendrier de suivi (7 consultations, 3 échographies, vaccins) n’a pas pu être relu aujourd’hui (Service-Public.fr, relu, confirme « 7 visites médicales » et les 3 échographies)."
   }
  }
 }
