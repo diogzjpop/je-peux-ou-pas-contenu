@@ -1,9 +1,4 @@
 {
- "verifie": "2026-12-03",
- "sources": {
-  "spf-suivi": {
-   "etat": "inaccessible",
-   "note": "La page sante.fr/node/1871321 apparaît bien dans la recherche, mais elle renvoie une erreur serveur à chaque tentative : le calendrier de suivi (7 consultations, 3 échographies, vaccins) n’a pas pu être relu aujourd’hui (Service-Public.fr, relu, confirme « 7 visites médicales » et les 3 échographies)."
-  }
- }
+ "verifie": "2026-12-04",
+ "sources": {}
 }

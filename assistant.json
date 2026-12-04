@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-03",
+ "maj": "2026-12-04",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -627,16 +627,17 @@
     "morue salee"
    ],
    "titre": "Poisson fumé ou mariné (saumon fumé, hareng…)",
-   "texte": "Fortement déconseillé : listériose. La congélation n’élimine pas la bactérie.",
+   "texte": "🇫🇷 En France (Santé publique France) : fortement déconseillé : listériose. La congélation n’élimine pas la bactérie.",
    "risque": "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né. Elle peut toucher le bébé même si tu n’as aucun symptôme.",
-   "astuce": "Cuit à cœur dans un plat chaud (quiche, pâtes, tarte), il ne présente plus de risque (NHS). Jamais cru ni en tartine.",
+   "astuce": "Jamais cru ni en tartine. Pour une quiche ou des pâtes, remplace-le par du saumon frais bien cuit.",
    "alternative": "Saumon frais bien cuit, ou œuf dur sur toast.",
    "src": [
     "spf-eviter",
     "nhs",
     "foodsafety"
    ],
-   "famille": "poisson"
+   "famille": "poisson",
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) et 🇺🇸 aux États-Unis (FoodSafety.gov) : accepté seulement cuit dans un plat jusqu’à être fumant (74 °C). L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "fort",
@@ -1081,12 +1082,13 @@
     "calzone"
    ],
    "titre": "Pizza",
-   "texte": "Possible si les ingrédients sont cuits à cœur et la pizza servie chaude. À écarter : jambon cru, saumon fumé, chorizo ou pepperoni non cuits, gorgonzola, œuf peu cuit. La mozzarella fondue est acceptable.",
-   "alternative": "Margherita, végétarienne, poulet, reine (jambon chaud).",
+   "texte": "🇫🇷 En France (Santé publique France) : possible si les ingrédients sont cuits à cœur et la pizza servie chaude. À écarter : jambon (cru ou blanc), saumon fumé, chorizo ou pepperoni, gorgonzola, œuf peu cuit. La mozzarella fondue est acceptable.",
+   "alternative": "Margherita, végétarienne, poulet.",
    "src": [
     "spf-eviter",
     "nhs"
-   ]
+   ],
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : le jambon, le chorizo, le pepperoni, le gorgonzola et le saumon fumé sont acceptés s’ils sont cuits jusqu’à être fumants. L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "deconseille",
@@ -1220,11 +1222,12 @@
     "croque"
    ],
    "titre": "Sandwichs",
-   "texte": "Choisis poulet cuit, œuf dur, fromage à pâte pressée cuite, ou thon (à limiter). Évite le jambon froid, le saumon fumé, les fromages à croûte, les pousses et les sauces maison à l’œuf cru. Un croque-monsieur bien chaud est acceptable.",
+   "texte": "🇫🇷 En France (Santé publique France) : choisis poulet cuit, œuf dur, fromage à pâte pressée cuite, ou thon (à limiter). Évite le jambon, même chaud (croque-monsieur), le saumon fumé, les fromages à croûte, les pousses et les sauces maison à l’œuf cru.",
    "src": [
     "spf-eviter",
     "foodsafety"
-   ]
+   ],
+   "attention": "🇺🇸 Aux États-Unis (FoodSafety.gov) : le jambon est accepté réchauffé jusqu’à être fumant (74 °C), par exemple dans un croque-monsieur très chaud. L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "info",

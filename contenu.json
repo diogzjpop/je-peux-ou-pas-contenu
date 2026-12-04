@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-03",
+ "maj": "2026-12-04",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -256,8 +256,12 @@
       ],
       [
        "fort",
-       "Poisson cru, fumé ou mariné (sushi, sashimi, saumon fumé, tarama) et coquillages crus. La congélation n’élimine pas la listéria.",
+       "🇫🇷 En France (Santé publique France) : poisson cru, fumé ou mariné (sushi, sashimi, saumon fumé, tarama) et coquillages crus, à éviter. La congélation n’élimine pas la listéria.",
        "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, faible poids de naissance, infection grave du nouveau-né (méningite). Elle peut toucher le bébé même si tu n’as aucun symptôme."
+      ],
+      [
+       "info",
+       "🇺🇸 Aux États-Unis (FoodSafety.gov) : le poisson fumé vendu au frais est accepté seulement cuit dans un plat, jusqu’à être fumant (74 °C). L’appli suit l’avis français, plus prudent."
       ],
       [
        "faire",
