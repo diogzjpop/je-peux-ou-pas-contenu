@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -419,8 +419,16 @@
       ],
       [
        "deconseille",
-       "🇺🇸 Aux États-Unis (FDA) : thon obèse (patudo), roi maquereau (thazard), hoplostète rouge (empereur) et tile du golfe du Mexique, à éviter (mercure). Pas de consigne française pour ces espèces.",
+       "Thon obèse (patudo), roi maquereau (thazard), hoplostète rouge (empereur) et tile du golfe du Mexique : à éviter par précaution (mercure).",
        "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse. Il s’accumule surtout chez les poissons prédateurs."
+      ],
+      [
+       "limiter",
+       "🇫🇷 En France (Anses) : l’empereur est à limiter. Pas de consigne française pour les autres espèces."
+      ],
+      [
+       "deconseille",
+       "🇺🇸 Aux États-Unis (FDA) : ces quatre poissons sont à éviter (mercure). L’appli suit cet avis, plus prudent."
       ],
       [
        "limiter",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -809,7 +809,7 @@
     "tilefish"
    ],
    "titre": "Thon obèse, roi maquereau, empereur, tile",
-   "texte": "🇫🇷 En France : pas de consigne particulière pour ces espèces dans nos sources. Par précaution, l’appli suit l’avis américain.",
+   "texte": "🇫🇷 En France (Anses) : l’empereur est à limiter. Pas de consigne particulière pour les autres espèces dans nos sources. Par précaution, l’appli suit l’avis américain, plus prudent.",
    "risque": "Le méthylmercure est toxique pour le cerveau du bébé, particulièrement vulnérable pendant la grossesse.",
    "alternative": "Saumon, cabillaud, colin ou sardines cuits.",
    "src": [

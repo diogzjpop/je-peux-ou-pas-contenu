@@ -1,4 +1,9 @@
 {
- "verifie": "2026-12-04",
- "sources": {}
+ "verifie": "2026-12-05",
+ "sources": {
+  "mothertobaby": {
+   "etat": "a_verifier",
+   "note": "La fiche (janvier 2026) dit « Avoid ready-to-eat salads » alors que l’appli accepte les salades en sachet bien lavées ; on ne sait pas si la fiche vise les salades en sachet ou les salades traiteur toutes prêtes."
+  }
+ }
 }
