@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-05",
+ "maj": "2026-12-06",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -88,7 +88,7 @@
    "zone": "FR",
    "org": "Service-Public.fr (DILA)",
    "date": "vérifié le 16/03/2026",
-   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15804"
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F963"
   },
   "spf-activite": {
    "titre": "L’activité physique pendant la grossesse",
