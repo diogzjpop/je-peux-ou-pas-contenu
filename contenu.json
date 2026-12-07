@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -441,8 +441,12 @@
       ],
       [
        "fort",
-       "Crustacés décortiqués vendus cuits et coquillages crus. Achète les crustacés crus et cuis-les toi-même.",
+       "🇫🇷 En France (Santé publique France) : crustacés décortiqués vendus cuits et coquillages crus, à éviter. Achète les crustacés crus et cuis-les toi-même.",
        "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, faible poids de naissance, infection grave du nouveau-né (méningite). Elle peut toucher le bébé même si tu n’as aucun symptôme."
+      ],
+      [
+       "info",
+       "🇬🇧 Au Royaume-Uni (NHS) : les crevettes déjà cuites vendues au froid sont acceptées seulement recuites jusqu’à être fumantes. L’appli suit l’avis français, plus prudent."
       ],
       [
        "ok",

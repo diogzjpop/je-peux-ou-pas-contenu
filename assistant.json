@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -888,14 +888,15 @@
     "surimi"
    ],
    "titre": "Crevettes décortiquées et crustacés vendus cuits au froid",
-   "texte": "Fortement déconseillés : risque de listériose.",
+   "texte": "🇫🇷 En France (Santé publique France) : fortement déconseillés : risque de listériose.",
    "risque": "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né. Elle peut toucher le bébé même si tu n’as aucun symptôme.",
    "astuce": "Achète-les crues et cuis-les toi-même jusqu’à ce qu’elles soient roses, chaudes à cœur.",
    "alternative": "Crevettes sautées bien chaudes.",
    "src": [
     "spf-eviter"
    ],
-   "famille": "poisson"
+   "famille": "poisson",
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : les crevettes déjà cuites vendues au froid sont acceptées seulement recuites jusqu’à être fumantes. L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "ok",
@@ -1645,11 +1646,12 @@
     "orange pressee"
    ],
    "titre": "Jus de fruits et smoothies",
-   "texte": "Les jus pasteurisés du commerce sont acceptables. Un jus pressé minute à partir de fruits lavés l’est aussi. Évite les jus frais non pasteurisés vendus en bouteille. Limite les quantités à cause du sucre.",
+   "texte": "🇫🇷 En France : pas de consigne particulière dans nos sources. Les jus pasteurisés du commerce sont acceptables. Évite les jus non pasteurisés : jus frais vendus en bouteille et jus pressés minute. Limite les quantités à cause du sucre.",
    "src": [
     "foodsafety",
     "spf-precautions"
-   ]
+   ],
+   "attention": "🇺🇸 Aux États-Unis (FoodSafety.gov) : les jus non pasteurisés, même pressés minute, sont à éviter, sauf s’ils sont portés à ébullition au moins 1 minute. L’appli suit cet avis, plus prudent."
   },
   {
    "niveau": "ok",
