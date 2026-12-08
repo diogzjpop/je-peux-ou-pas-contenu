@@ -1,17 +1,13 @@
 {
- "verifie": "2026-12-07",
+ "verifie": "2026-12-08",
  "sources": {
   "mothertobaby": {
    "etat": "a_verifier",
    "note": "La fiche (janvier 2026) dit « Avoid ready-to-eat salads » alors que l’appli accepte les salades en sachet bien lavées ; on ne sait pas si la fiche vise les salades en sachet ou les salades traiteur toutes prêtes. Elle dit aussi « Do not eat refrigerated hummus » sauf cuit dans un plat, alors que la fiche « Houmous, guacamole, tzatziki… » (qui ne cite pas cette source) l’accepte."
   },
-  "sante-alim": {
-   "etat": "inaccessible",
-   "note": "Page trouvée par la recherche (sante.fr/enceinte-une-alimentation-saine-et-equilibree et sante.fr/node/1068438) mais illisible pendant cette vérification (erreur serveur à chaque essai) ; repères du jour non revérifiés."
-  },
   "ansm-ains": {
    "etat": "inaccessible",
-   "note": "Le PDF renvoie une page de maintenance « Le site des archives de l’ANSM est temporairement indisponible » ; contenu non relu (un article Vidal confirme la contre-indication des AINS à partir du 6ᵉ mois, mais ce n’est pas la source)."
+   "note": "Le PDF renvoie toujours la page « Le site des archives de l’ANSM est temporairement indisponible » ; contenu non relu. Une page ANSM du 25/04/2025 (« Anti-inflammatoires non stéroïdiens (AINS) chez les femmes enceintes ») confirme « contre-indiqués à partir du sixième mois de grossesse », mais c’est un autre document."
   }
  }
 }
