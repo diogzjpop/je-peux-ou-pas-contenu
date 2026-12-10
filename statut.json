@@ -1,9 +1,17 @@
 {
- "verifie": "2026-12-09",
+ "verifie": "2026-12-10",
  "sources": {
+  "foodsafety": {
+   "etat": "a_verifier",
+   "note": "La page (relue le 05/10/2026) dit d’éviter « Any unheated queso fresco-type cheeses, when made with pasteurized or unpasteurized (raw) milk or similar fresh, soft cheeses such as queso blanco and requesón », alors que la fiche « Feta, mozzarella, ricotta, fromage frais… » (qui ne cite pas cette source) les juge acceptables s’ils sont pasteurisés ; la ligne US de la carte Fromages a été précisée."
+  },
   "mothertobaby": {
    "etat": "a_verifier",
    "note": "La fiche (janvier 2026) dit « Avoid ready-to-eat salads » alors que l’appli accepte les salades en sachet bien lavées ; on ne sait pas si la fiche vise les salades en sachet ou les salades traiteur toutes prêtes. Elle dit aussi « Do not eat refrigerated hummus » sauf cuit dans un plat, alors que la fiche « Houmous, guacamole, tzatziki… » (qui ne cite pas cette source) l’accepte."
+  },
+  "ansm-ains": {
+   "etat": "inaccessible",
+   "note": "Le PDF renvoie une page de maintenance (« Le site des archives de l’ANSM est temporairement indisponible ») ; contenu non relu aujourd’hui, mais la page ANSM principale confirme toujours la contre-indication de l’ibuprofène et de l’aspirine à partir du 6ᵉ mois."
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-07",
+ "maj": "2026-12-10",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -314,7 +314,7 @@
       ],
       [
        "info",
-       "🇺🇸 Aux États-Unis (FoodSafety.gov) : les fromages pasteurisés sont acceptés. L’appli suit l’avis français, plus prudent."
+       "🇺🇸 Aux États-Unis (FoodSafety.gov) : les fromages pasteurisés sont acceptés, sauf les fromages frais type queso fresco, à chauffer jusqu’à être fumants (74 °C). L’appli suit l’avis français, plus prudent."
       ],
       [
        "deconseille",
