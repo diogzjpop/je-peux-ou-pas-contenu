@@ -1,9 +1,9 @@
 {
- "verifie": "2026-12-11",
+ "verifie": "2026-12-12",
  "sources": {
   "foodsafety": {
    "etat": "a_verifier",
-   "note": "La page (relue le 05/10/2026) dit d’éviter « Any unheated queso fresco-type cheeses, when made with pasteurized or unpasteurized (raw) milk or similar fresh, soft cheeses such as queso blanco and requesón », alors que la fiche « Feta, mozzarella, ricotta, fromage frais… » (qui ne cite pas cette source) les juge acceptables s’ils sont pasteurisés ; la ligne US de la carte Fromages a été précisée."
+   "note": "La page (relue le 05/10/2026) dit d’éviter « Any unheated queso fresco-type cheeses, when made with pasteurized or unpasteurized (raw) milk or similar fresh, soft cheeses such as queso blanco and requesón », alors que la fiche « Feta, mozzarella, ricotta, fromage frais… » (qui ne cite pas cette source) les juge acceptables s’ils sont pasteurisés ; la ligne US de la carte Fromages le précise déjà."
   },
   "mothertobaby": {
    "etat": "a_verifier",
@@ -11,7 +11,7 @@
   },
   "ansm-ains": {
    "etat": "inaccessible",
-   "note": "Le PDF renvoie une page de maintenance (« Le site des archives de l’ANSM est temporairement indisponible ») ; contenu non relu aujourd’hui, mais la page ANSM principale confirme toujours la contre-indication de l’ibuprofène et de l’aspirine à partir du 6ᵉ mois."
+   "note": "Le PDF renvoie toujours une page de maintenance du site des archives de l’ANSM ; contenu non relu aujourd’hui, mais la page ANSM principale confirme « formellement contre-indiqué à partir du 6ème mois » pour l’ibuprofène et l’aspirine."
   }
  }
 }
