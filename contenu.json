@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -59,7 +59,7 @@
    "titre": "Enceinte, une alimentation saine et équilibrée durant la grossesse",
    "zone": "FR",
    "org": "mpedia, Association Française de Pédiatrie Ambulatoire (sante.fr)",
-   "date": "publié le 28/08/2025",
+   "date": "publié le 16/11/2026",
    "url": "https://www.sante.fr/enceinte-une-alimentation-saine-et-equilibree"
   },
   "spf-nutriments": {

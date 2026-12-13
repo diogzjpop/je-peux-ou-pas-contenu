@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-07",
+ "maj": "2026-12-13",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -177,7 +177,7 @@
    "attention": "Les fromages à croûte fleurie ou lavée (camembert, brie, munster), les persillés (roquefort, bleu) et le lait cru restent déconseillés."
   },
   {
-   "niveau": "info",
+   "niveau": "deconseille",
    "noms": [
     "gouda",
     "edam",
@@ -191,7 +191,7 @@
     "fromage a pate pressee non cuite"
    ],
    "titre": "Fromages à pâte pressée non cuite (cantal, tomme, gouda, raclette…)",
-   "texte": "Acceptables s’ils sont au lait pasteurisé : évite le lait cru. Vérifie l’étiquette. Pour le morbier, évite-le (même pasteurisé, le risque listéria existe).",
+   "texte": "🇫🇷 En France (Santé publique France) : les fromages à pâte pressée non cuite à affinage court (comme le reblochon ou le morbier) sont à éviter, qu’ils soient au lait cru ou pasteurisés. Évite aussi tous ceux au lait cru. Une autre source française (mpedia) accepte les fromages au lait pasteurisé sans croûte : l’appli suit l’avis le plus prudent.",
    "alternative": "Au doute : emmental, comté, gruyère.",
    "src": [
     "spf-eviter",
