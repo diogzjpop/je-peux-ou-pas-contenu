@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -551,10 +551,11 @@
    "texte": "Autorisées si elles sont cuites à cœur : plus de rose ni de rouge, jus clair. Bon apport de fer et de protéines.",
    "src": [
     "spf-eviter",
-    "sante-autorises"
+    "sante-autorises",
+    "spf-precautions"
    ],
    "famille": "viande",
-   "attention": "Saignante, rosée ou crue (tartare, carpaccio, magret rosé) : fortement déconseillée. La charcuterie (jambon, saucisson, pâté, rillettes) l’est aussi."
+   "attention": "Saignante, rosée ou crue (tartare, carpaccio, magret rosé) : fortement déconseillée. La charcuterie (jambon, saucisson, pâté, rillettes) l’est aussi. Le grand gibier est aussi déconseillé (traces de plomb possibles)."
   },
   {
    "niveau": "info",

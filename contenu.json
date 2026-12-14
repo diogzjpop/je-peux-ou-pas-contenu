@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -376,8 +376,12 @@
        "🇬🇧 Au Royaume-Uni (NHS) : à éviter complètement. L’appli suit cet avis, plus prudent."
       ],
       [
+       "deconseille",
+       "Grand gibier : déconseillé, la viande peut contenir des traces de plomb."
+      ],
+      [
        "ok",
-       "Viandes bien cuites, sans trace rouge à cœur."
+       "Viandes bien cuites, sans trace rouge à cœur (sauf grand gibier)."
       ]
      ]
     },

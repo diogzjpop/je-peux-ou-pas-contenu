@@ -1,13 +1,13 @@
 {
- "verifie": "2026-12-13",
+ "verifie": "2026-12-14",
  "sources": {
   "spf-eviter": {
    "etat": "a_verifier",
-   "note": "La page dit d’oublier « les fromages à pâte pressée non cuite à affinage court », « qu’ils soient au lait cru ou pasteurisés » (fiche Pâte pressée non cuite mise à jour), mais la fiche « Raclette et tartiflette » juge encore acceptable le fromage à raclette pasteurisé bien fondu : la page ne dit pas si la cuisson change la consigne ni quels fromages sont « à affinage court »."
+   "note": "La page (relue le 14/12/2026) dit d’éviter « les fromages à pâte pressée non cuite à affinage court », « qu’ils soient au lait cru ou pasteurisés », mais la fiche « Raclette et tartiflette » juge encore acceptable le fromage à raclette pasteurisé bien fondu : la page ne dit pas si la cuisson change la consigne ni si la raclette est « à affinage court »."
   },
   "foodsafety": {
    "etat": "a_verifier",
-   "note": "La page (relue le 05/10/2026) dit d’éviter « Any unheated queso fresco-type cheeses, when made with pasteurized or unpasteurized (raw) milk », alors que la fiche « Feta, mozzarella, ricotta, fromage frais… » (qui ne cite pas cette source) les juge acceptables s’ils sont pasteurisés ; la ligne US de la carte Fromages le précise déjà."
+   "note": "La page (relue le 05/10/2026) dit d’éviter « Any unheated queso fresco-type cheeses, when made with pasteurized or unpasteurized (raw) milk » (y compris queso blanco et requesón, proche de la ricotta), alors que la fiche « Feta, mozzarella, ricotta, fromage frais… » (qui ne cite pas cette source) accepte ricotta et fromage frais pasteurisés ; la feta et la mozzarella pasteurisées sont bien acceptées par la page."
   },
   "mothertobaby": {
    "etat": "a_verifier",
