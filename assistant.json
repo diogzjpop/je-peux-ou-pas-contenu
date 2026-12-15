@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -682,8 +682,7 @@
     "poisson pane",
     "baton de poisson",
     "limande",
-    "plie",
-    "dorade royale"
+    "plie"
    ],
    "titre": "Poisson bien cuit",
    "texte": "Autorisé et recommandé, cuit à cœur (chair opaque qui s’effeuille). Deux fois par semaine, dont un poisson gras (saumon, sardine, maquereau).",
@@ -693,7 +692,7 @@
     "nhs"
    ],
    "famille": "poisson",
-   "attention": "Seulement du poisson frais ou surgelé bien cuit. Le saumon fumé, le poisson mariné ou cru (sushi, tartare, gravlax, carpaccio) et les œufs de poisson (tarama) sont fortement déconseillés. Limite aussi le thon."
+   "attention": "Seulement du poisson frais ou surgelé bien cuit. Le saumon fumé, le poisson mariné ou cru (sushi, tartare, gravlax, carpaccio) et les œufs de poisson (tarama) sont fortement déconseillés. Limite aussi le thon et la dorade royale."
   },
   {
    "niveau": "limiter",
@@ -711,6 +710,7 @@
     "raie",
     "aiglefin",
     "daurade",
+    "dorade royale",
     "turbot",
     "flétan",
     "fletan",
