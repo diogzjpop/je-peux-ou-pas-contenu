@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-14",
+ "maj": "2026-12-16",
  "niveaux": {
   "fort": {
    "icone": "⛔",
@@ -130,7 +130,7 @@
    "titre": "Les femmes enceintes doivent-elles éviter de manger du poisson ?",
    "org": "Santé.fr (Service Public d’Information en Santé), recommandations de l’Anses",
    "date": "publié le 17/03/2025",
-   "url": "https://www.sante.fr/node/11302691"
+   "url": "https://www.sante.fr/decryptage/nos-reponses/les-femmes-enceintes-doivent-elles-eviter-de-manger-du-poisson"
   },
   "spf-tabac": {
    "zone": "FR",
@@ -377,11 +377,19 @@
       ],
       [
        "deconseille",
-       "Grand gibier : déconseillé, la viande peut contenir des traces de plomb."
+       "Gibier : à éviter par précaution, la viande peut contenir des traces de plomb."
+      ],
+      [
+       "deconseille",
+       "🇫🇷 En France (Santé publique France) : le grand gibier est déconseillé (traces de plomb possibles)."
+      ],
+      [
+       "deconseille",
+       "🇬🇧 Au Royaume-Uni (NHS) : tout le gibier est à éviter, comme l’oie, la perdrix, le faisan ou le chevreuil. L’appli suit cet avis, plus prudent."
       ],
       [
        "ok",
-       "Viandes bien cuites, sans trace rouge à cœur (sauf grand gibier)."
+       "Viandes bien cuites, sans trace rouge à cœur (sauf gibier)."
       ]
      ]
     },

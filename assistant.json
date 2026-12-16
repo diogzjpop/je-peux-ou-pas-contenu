@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -389,14 +389,14 @@
    "attention": "🇬🇧 Au Royaume-Uni (NHS) : le pâté de viande est accepté s’il est gardé au frais et mangé avant la date limite. L’appli suit l’avis français, plus prudent."
   },
   {
-   "niveau": "ok",
+   "niveau": "limiter",
    "noms": [
     "lardons",
     "bacon cuit",
     "lardons cuits"
    ],
    "titre": "Lardons et bacon bien cuits",
-   "texte": "Acceptables s’ils sont bien cuits à la poêle ou au four, jusqu’à être croustillants. Évite le bacon cru ou peu cuit.",
+   "texte": "Acceptables s’ils sont bien cuits à la poêle ou au four, jusqu’à être croustillants, mais à consommer de manière limitée, comme toute la charcuterie. Évite le bacon cru ou peu cuit.",
    "src": [
     "spf-eviter",
     "foodsafety"
@@ -405,7 +405,7 @@
    "attention": "Le bacon cru ou peu cuit et la charcuterie sèche (saucisson, jambon cru, chorizo) sont fortement déconseillés."
   },
   {
-   "niveau": "info",
+   "niveau": "limiter",
    "noms": [
     "saucisse",
     "merguez",
@@ -417,12 +417,13 @@
     "andouillette"
    ],
    "titre": "Saucisses, merguez, boudin",
-   "texte": "À cuire toi-même (ou à faire cuire) jusqu’à ce qu’elles soient bien cuites à cœur, sans trace rose. Les saucisses déjà cuites vendues au froid sont à éviter.",
+   "texte": "🇫🇷 En France (Santé publique France) : la charcuterie est à consommer de manière limitée. Préfère celle à cuire toi-même (saucisses, boudin noir), bien cuite à cœur, sans trace rose. Les saucisses déjà cuites vendues au froid sont à éviter.",
    "src": [
     "spf-eviter",
     "nhs"
    ],
-   "famille": "viande"
+   "famille": "viande",
+   "attention": "🇬🇧 Au Royaume-Uni (NHS) : les saucisses et le boudin noir bien cuits, sans trace rose, sont acceptés sans limite particulière. L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "deconseille",
@@ -555,7 +556,7 @@
     "spf-precautions"
    ],
    "famille": "viande",
-   "attention": "Saignante, rosée ou crue (tartare, carpaccio, magret rosé) : fortement déconseillée. La charcuterie (jambon, saucisson, pâté, rillettes) l’est aussi. Le grand gibier est aussi déconseillé (traces de plomb possibles)."
+   "attention": "Saignante, rosée ou crue (tartare, carpaccio, magret rosé) : fortement déconseillée. La charcuterie (jambon, saucisson, pâté, rillettes) l’est aussi. Le gibier (chevreuil, sanglier, faisan, perdrix, oie) est aussi déconseillé (traces de plomb possibles)."
   },
   {
    "niveau": "info",
