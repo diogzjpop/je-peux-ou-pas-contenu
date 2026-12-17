@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "suggestions": [
   "Sushi",
   "Camembert",
@@ -436,13 +436,14 @@
     "knack"
    ],
    "titre": "Hot-dog et saucisses déjà cuites",
-   "texte": "Déconseillés par précaution (listéria sur les produits cuits vendus au froid), sauf s’ils sont chauffés jusqu’à devenir bouillants à cœur.",
+   "texte": "🇫🇷 En France (Santé publique France) : à éviter, comme les autres charcuteries du commerce déjà cuites et conservées au froid : la listéria peut s’y développer.",
    "risque": "Listériose : fausse couche, mort du bébé in utero, accouchement prématuré, infection grave du nouveau-né. Elle peut toucher le bébé même si tu n’as aucun symptôme.",
    "src": [
     "spf-eviter",
     "foodsafety"
    ],
-   "famille": "viande"
+   "famille": "viande",
+   "attention": "🇺🇸 Aux États-Unis (FoodSafety.gov) : acceptables seulement réchauffés jusqu’à être fumants (74 °C). L’appli suit l’avis français, plus prudent."
   },
   {
    "niveau": "deconseille",

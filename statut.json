@@ -1,25 +1,25 @@
 {
- "verifie": "2026-12-16",
+ "verifie": "2026-12-17",
  "sources": {
   "spf-eviter": {
    "etat": "a_verifier",
-   "note": "La page (lue le 16/12/2026) dit toujours d’éviter « les fromages à pâte pressée non cuite à affinage court », « qu’ils soient au lait cru ou pasteurisés », sans parler de raclette, alors que la fiche « Raclette et tartiflette » juge acceptable le fromage à raclette pasteurisé bien fondu (et que la fiche « Fromages à pâte pressée non cuite » le déconseille) : la page ne dit pas si la cuisson change la consigne."
+   "note": "La page (lue le 17/12/2026) dit toujours d’éviter « les fromages à pâte pressée non cuite à affinage court », « qu’ils soient au lait cru ou pasteurisés », sans parler de raclette, alors que la fiche « Raclette et tartiflette » juge acceptable le fromage à raclette pasteurisé bien fondu (et que la fiche « Fromages à pâte pressée non cuite » le déconseille) : la page ne dit pas si la cuisson change la consigne."
   },
   "nhs": {
    "etat": "a_verifier",
-   "note": "La page (relue le 15/06/2026) dit de limiter les tisanes : « avoid drinking more than 4 cups of herbal tea a day », et d’éviter celles à la racine de réglisse, alors que la carte « Les repères du jour » (qui ne cite pas le NHS) conseille « de l’eau plate ou des tisanes à volonté »."
+   "note": "La page (relue le 15/06/2026) dit de limiter les tisanes : « no more than 4 cups of herbal tea a day », et d’éviter celles à la racine de réglisse, alors que la carte « Les repères du jour » (qui ne cite pas le NHS) conseille « de l’eau plate ou des tisanes à volonté »."
   },
   "foodsafety": {
    "etat": "a_verifier",
-   "note": "La page (relue le 05/10/2026) dit d’éviter « Any unheated queso fresco-type cheeses » (fromages frais de type queso fresco, même pasteurisés), alors que la fiche « Feta, mozzarella, ricotta, fromage frais… » (qui ne cite pas cette source) accepte ricotta et fromage frais pasteurisés."
+   "note": "La page (relue le 05/10/2026) met sur la liste à éviter les fromages frais de type queso fresco non chauffés (« Unheated queso fresco-type cheeses »), même pasteurisés, alors que la fiche « Feta, mozzarella, ricotta, fromage frais… » (qui ne cite pas cette source) accepte ricotta et fromage frais pasteurisés."
   },
   "mothertobaby": {
    "etat": "a_verifier",
-   "note": "La fiche (janvier 2026) dit « Avoid ready-to-eat salads » alors que l’appli accepte les salades en sachet bien lavées, et « Do not eat refrigerated hummus » alors que la fiche « Houmous, guacamole, tzatziki… » (qui ne cite pas cette source) l’accepte."
+   "note": "La fiche (janvier 2026) dit d’éviter les « ready-to-eat salads » alors que l’appli accepte les salades en sachet bien lavées, et le « refrigerated hummus » alors que la fiche « Houmous, guacamole, tzatziki… » (qui ne cite pas cette source) l’accepte."
   },
   "ansm-ains": {
    "etat": "inaccessible",
-   "note": "Le site d’archives de l’ANSM affiche une page de maintenance (« temporairement indisponible ») le 16/12/2026 : la lettre de 2009 n’a pas pu être relue, aucune autre adresse officielle trouvée."
+   "note": "Le site d’archives de l’ANSM affiche toujours une page de maintenance (« temporairement indisponible ») le 17/12/2026 : la lettre de 2009 n’a pas pu être relue, aucune autre adresse officielle de la même lettre trouvée."
   }
  }
 }
