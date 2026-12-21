@@ -1,9 +1,9 @@
 {
- "verifie": "2026-12-20",
+ "verifie": "2026-12-21",
  "sources": {
   "spf-eviter": {
    "etat": "a_verifier",
-   "note": "La page (lue le 20/12/2026, « publié le 15/10/2025 ») dit toujours d’éviter « les pâtes pressées non cuites à affinage court (reblochon, morbier) », même pasteurisées, sans parler de raclette, alors que la fiche « Raclette et tartiflette » juge acceptable le fromage à raclette pasteurisé bien fondu (et que la fiche « Fromages à pâte pressée non cuite » le déconseille) : la page ne dit pas si la cuisson change la consigne."
+   "note": "La page (lue le 21/12/2026, « publié le 15/10/2025 ») dit toujours d’éviter « les pâtes pressées non cuites à affinage court (reblochon, morbier) », même pasteurisées, sans parler de raclette, alors que la fiche « Raclette et tartiflette » juge acceptable le fromage à raclette pasteurisé bien fondu (et que la fiche « Fromages à pâte pressée non cuite » le déconseille) : la page ne dit pas si la cuisson change la consigne."
   },
   "sante-alim": {
    "etat": "a_verifier",
@@ -23,7 +23,7 @@
   },
   "ansm-ains": {
    "etat": "inaccessible",
-   "note": "Le PDF de la lettre (archive.ansm.sante.fr) affiche toujours une page de maintenance le 20/12/2026. Une page ANSM du 25/04/2025 confirme que « les AINS sont contre-indiqués chez les femmes enceintes à partir du sixième mois de grossesse », comme l’appli."
+   "note": "Le PDF de la lettre (archive.ansm.sante.fr) affiche toujours une page de maintenance le 21/12/2026. Une page ANSM du 25/04/2025 confirme que « les AINS sont contre-indiqués chez les femmes enceintes à partir du sixième mois de grossesse », comme l’appli."
   }
  }
 }
