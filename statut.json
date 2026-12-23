@@ -1,13 +1,17 @@
 {
- "verifie": "2026-12-22",
+ "verifie": "2026-12-23",
  "sources": {
   "spf-eviter": {
    "etat": "a_verifier",
-   "note": "La page (lue le 22/12/2026, « publié le 15/10/2025 ») dit toujours d’éviter « les pâtes pressées non cuites à affinage court (reblochon, morbier) », même pasteurisées, sans parler de raclette, alors que la fiche « Raclette et tartiflette » juge acceptable le fromage à raclette pasteurisé bien fondu (et que la fiche « Fromages à pâte pressée non cuite » le déconseille) : la page ne dit pas si la cuisson change la consigne."
+   "note": "La page (lue le 23/12/2026, « publié le 15/10/2025 ») dit toujours d’éviter « les pâtes pressées non cuites à affinage court (reblochon, morbier) », même pasteurisées, sans parler de raclette, alors que la fiche « Raclette et tartiflette » juge acceptable le fromage à raclette pasteurisé bien fondu (et que la fiche « Fromages à pâte pressée non cuite » le déconseille) : la page ne dit pas si la cuisson change la consigne."
   },
   "sante-alim": {
    "etat": "a_verifier",
    "note": "La page (« publié le 16/11/2026 ») dit « Certains poissons sont à éviter » et cite « espadon, requin, siki, anguille, silure, brochet, dorade, thon, etc. », alors que l’appli met le thon (même en conserve) et la dorade à « limiter » (Anses) et ne parle pas du brochet ; les cartes et fiches concernées (« Poissons et fruits de mer », « Thon et poissons prédateurs », « Poisson bien cuit », « Sandwichs ») ne citent pas cette source."
+  },
+  "ansm-ains": {
+   "etat": "inaccessible",
+   "note": "Le 23/12/2026, l’adresse du PDF (lettre Afssaps de février 2009, « lp-090227-grossesse-ains.pdf ») n’affiche qu’un message : le site des archives de l’ANSM est « temporairement indisponible » ; la consigne de l’appli (AINS contre-indiqués à partir du 6ᵉ mois) reste confirmée par la page ANSM « Les risques de la prise de médicaments lors de votre grossesse »."
   },
   "nhs": {
    "etat": "a_verifier",
@@ -15,7 +19,7 @@
   },
   "foodsafety": {
    "etat": "a_verifier",
-   "note": "La page (relue le 05/10/2026) met sur la liste à éviter les fromages frais de type queso fresco non chauffés (« Unheated queso fresco-type cheeses »), même pasteurisés, alors que la fiche « Feta, mozzarella, ricotta, fromage frais… » (qui ne cite pas cette source) accepte ricotta et fromage frais pasteurisés."
+   "note": "La page (relue le 05/10/2026) met sur la liste à éviter les fromages frais de type queso fresco non chauffés (« Unheated queso fresco-type cheeses »), même pasteurisés, alors que la fiche « Feta, mozzarella, ricotta, fromage frais… » (qui ne cite pas cette source) accepte ricotta et fromage frais pasteurisés ; elle dit aussi d’éviter les « Premade deli salads (ham, chicken, or seafood salad) », alors que la fiche « Sandwichs » (qui cite cette source) propose le thon et que la fiche « Thon et poissons prédateurs » met la « salade de thon » à limiter : on ne sait pas si un sandwich au thon du commerce est visé."
   },
   "mothertobaby": {
    "etat": "a_verifier",
