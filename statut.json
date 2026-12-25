@@ -1,9 +1,9 @@
 {
- "verifie": "2026-12-24",
+ "verifie": "2026-12-25",
  "sources": {
   "spf-eviter": {
    "etat": "a_verifier",
-   "note": "La page (lue le 24/12/2026, « publié le 15/10/2025 ») dit toujours d’éviter « les pâtes pressées non cuites à affinage court (reblochon, morbier) », même pasteurisées, sans parler de raclette, alors que la fiche « Raclette et tartiflette » juge acceptable le fromage à raclette pasteurisé bien fondu (et que la fiche « Fromages à pâte pressée non cuite » le déconseille) : la page ne dit pas si la cuisson change la consigne."
+   "note": "La page (lue le 25/12/2026, « publié le 15/10/2025 ») dit toujours d’éviter « les pâtes pressées non cuites à affinage court (reblochon, morbier) », même pasteurisées, sans parler de raclette, alors que la fiche « Raclette et tartiflette » juge acceptable le fromage à raclette pasteurisé bien fondu (et que la fiche « Fromages à pâte pressée non cuite » le déconseille) : la page ne dit pas si la cuisson change la consigne."
   },
   "sante-alim": {
    "etat": "a_verifier",
@@ -11,7 +11,7 @@
   },
   "ansm-ains": {
    "etat": "inaccessible",
-   "note": "Le 24/12/2026, l’adresse du PDF (lettre Afssaps de février 2009, « lp-090227-grossesse-ains.pdf ») n’affiche qu’un message : le site des archives de l’ANSM est « temporairement indisponible » ; la consigne de l’appli (AINS contre-indiqués à partir du 6ᵉ mois) reste confirmée par la page ANSM « Les risques de la prise de médicaments lors de votre grossesse »."
+   "note": "Le 25/12/2026, l’adresse du PDF (lettre Afssaps de février 2009, « lp-090227-grossesse-ains.pdf ») n’affiche qu’un message : le site des archives de l’ANSM est « temporairement indisponible » ; la consigne de l’appli (AINS contre-indiqués à partir du 6ᵉ mois) reste confirmée par la page ANSM « Les risques de la prise de médicaments lors de votre grossesse »."
   },
   "nhs": {
    "etat": "a_verifier",
