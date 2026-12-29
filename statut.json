@@ -1,21 +1,17 @@
 {
- "verifie": "2026-12-28",
+ "verifie": "2026-12-29",
  "sources": {
   "spf-eviter": {
    "etat": "a_verifier",
-   "note": "La page (lue le 28/12/2026, « publié le 15/10/2025 ») dit toujours d’éviter « les pâtes pressées non cuites à affinage court (reblochon, morbier) », même pasteurisées, sans parler de raclette. Or la fiche « Raclette et tartiflette » accepte le fromage à raclette pasteurisé bien fondu, tandis que la fiche « Fromages à pâte pressée non cuite » le déconseille. La page ne dit pas si la cuisson change la consigne."
+   "note": "La page (lue le 29/12/2026, « publié le 15/10/2025 ») dit toujours d’éviter « les pâtes pressées non cuites à affinage court (reblochon, morbier) », même pasteurisées, sans parler de raclette. Or la fiche « Raclette et tartiflette » accepte le fromage à raclette pasteurisé bien fondu, tandis que la fiche « Fromages à pâte pressée non cuite » le déconseille. La page ne dit pas si la cuisson change la consigne."
   },
   "sante-alim": {
    "etat": "a_verifier",
-   "note": "La page (lue le 28/12/2026, « publié le 16/11/2026 ») classe parmi les poissons à éviter « espadon, requin, siki, anguille, silure, brochet, dorade, thon, etc. ». L’appli met le thon (même en conserve), la dorade et le brochet à « limiter » (Anses). Les cartes et fiches concernées ne citent pas cette source."
-  },
-  "spf-tabac": {
-   "etat": "inaccessible",
-   "note": "Le 28/12/2026, la page apparaît toujours dans les résultats de recherche, mais le site de Santé publique France renvoie une erreur à chaque ouverture (adresse principale et variante « index.php »). Rien n’a pu être relu, et la carte « Alcool et tabac » n’a pas été modifiée."
+   "note": "La page (lue le 29/12/2026, « publié le 16/11/2026 ») classe parmi les poissons à éviter « espadon, requin, siki, anguille, silure, brochet, dorade, thon, etc. ». L’appli met le thon (même en conserve), la dorade et le brochet à « limiter » (Anses). Les cartes et fiches concernées ne citent pas cette source."
   },
   "nhs": {
    "etat": "a_verifier",
-   "note": "La page (relue le 15/06/2026, lue le 28/12/2026) limite les tisanes à « no more than 4 cups of herbal tea a day » et demande d’éviter celles à la racine de réglisse. Or la carte « Les repères du jour », qui ne cite pas le NHS, conseille « de l’eau plate ou des tisanes à volonté »."
+   "note": "La page (relue le 15/06/2026, lue le 29/12/2026) limite les tisanes à « no more than 4 cups of herbal tea a day » et demande d’éviter celles à la racine de réglisse. Or la carte « Les repères du jour », qui ne cite pas le NHS, conseille « de l’eau plate ou des tisanes à volonté »."
   },
   "foodsafety": {
    "etat": "a_verifier",
