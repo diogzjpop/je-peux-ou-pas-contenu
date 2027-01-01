@@ -1,33 +1,33 @@
 {
- "verifie": "2026-12-31",
+ "verifie": "2027-01-01",
  "sources": {
   "spf-eviter": {
    "etat": "a_verifier",
-   "note": "La page (lue le 31/12/2026, « publié le 15/10/2025 ») dit toujours d’éviter « les fromages à pâte pressée non cuite à affinage court » (reblochon, morbier), même pasteurisés, sans parler de raclette. Or la fiche « Raclette et tartiflette » accepte le fromage à raclette pasteurisé bien fondu, tandis que la fiche « Fromages à pâte pressée non cuite » (qui contient aussi le nom « raclette ») le déconseille. La page ne dit pas si la raclette est concernée ni si la cuisson change la consigne."
+   "note": "La page (lue le 01/01/2027, « publié le 15/10/2025 ») dit toujours d’éviter « les fromages à pâte pressée non cuite à affinage court » (reblochon, morbier), même pasteurisés, sans parler de raclette. Or la fiche « Raclette et tartiflette » accepte le fromage à raclette pasteurisé bien fondu, tandis que la fiche « Fromages à pâte pressée non cuite » (qui contient aussi le nom « raclette ») le déconseille. La page ne dit pas si la raclette est concernée ni si la cuisson change la consigne."
   },
   "sante-alim": {
    "etat": "a_verifier",
-   "note": "La page (lue le 31/12/2026, « publié le 16/11/2026 ») classe parmi les poissons à éviter « espadon, requin, siki, anguille, silure, brochet, dorade, thon, etc. ». L’appli met le thon (même en conserve), la dorade et le brochet à « limiter » (Anses). Les cartes et fiches concernées ne citent pas cette source, donc la règle de prudence n’a pas été appliquée automatiquement."
+   "note": "La page (lue le 01/01/2027, « publié le 16/11/2026 ») classe parmi les poissons à éviter « espadon, requin, siki, anguille, silure, brochet, dorade, thon, etc. ». L’appli met le thon (même en conserve), la dorade et le brochet à « limiter » (Anses). Les cartes et fiches concernées ne citent pas cette source, donc la règle de prudence n’a pas été appliquée automatiquement."
   },
   "nhs": {
    "etat": "a_verifier",
-   "note": "La page (relue le 15/06/2026, lue le 31/12/2026) dit « avoid drinking more than 4 cups of herbal tea a day » et « avoid teas containing liquorice root ». Or la carte « Les repères du jour », qui ne cite pas le NHS, conseille « de l’eau plate ou des tisanes à volonté »."
+   "note": "La page (relue le 15/06/2026, lue le 01/01/2027) dit « avoid drinking more than 4 cups of herbal tea a day » et « avoid teas containing liquorice root ». Or la carte « Les repères du jour », qui ne cite pas le NHS, conseille « de l’eau plate ou des tisanes à volonté »."
   },
   "foodsafety": {
    "etat": "a_verifier",
-   "note": "La page (relue le 05/10/2026, lue le 31/12/2026) dit « Don't buy or eat premade ham salad, chicken salad, or seafood salad » : on ne sait pas si cela vise le sandwich au thon proposé dans la fiche « Sandwichs », qui cite cette source. Elle met aussi à éviter le fromage frais type queso fresco non chauffé, alors que la fiche « Feta, mozzarella, ricotta, fromage frais… », qui ne la cite pas, accepte la ricotta et le fromage frais pasteurisés."
+   "note": "La page (relue le 05/10/2026, lue le 01/01/2027) dit « Don't buy or eat premade ham salad, chicken salad, or seafood salad » : on ne sait pas si cela vise le sandwich au thon proposé dans la fiche « Sandwichs », qui cite cette source. Elle met aussi à éviter le fromage frais type queso fresco non chauffé, alors que la fiche « Feta, mozzarella, ricotta, fromage frais… », qui ne la cite pas, accepte la ricotta et le fromage frais pasteurisés."
   },
   "mothertobaby": {
    "etat": "a_verifier",
-   "note": "La fiche (janvier 2026, lue le 31/12/2026) demande « Avoid ready-to-eat salads ». Or la carte « Fruits, légumes et herbes », qui cite cette source, accepte les salades en sachet bien lavées : on ne sait pas si la fiche vise les salades en sachet ou les salades traiteur. Elle dit aussi « Do not eat refrigerated hummus », alors que la fiche « Houmous, guacamole, tzatziki… », qui ne cite pas cette source, l’accepte."
+   "note": "La fiche (janvier 2026, lue le 01/01/2027) demande « Avoid ready-to-eat salads ». Or la carte « Fruits, légumes et herbes », qui cite cette source, accepte les salades en sachet bien lavées : on ne sait pas si la fiche vise les salades en sachet ou les salades traiteur. Elle dit aussi « Do not eat refrigerated hummus », alors que la fiche « Houmous, guacamole, tzatziki… », qui ne cite pas cette source, l’accepte."
   },
   "ansm-ains": {
    "etat": "a_verifier",
-   "note": "Le 31/12/2026, le PDF n’a pu être lu que par une copie en cache de date inconnue ; son contenu (AINS « contre-indiqués chez la femme enceinte à partir du début du 6ème mois », aspirine à partir de 500 mg/j) concorde avec l’appli, mais le 30/12 l’adresse affichait « Le site des archives de l’ANSM est temporairement indisponible » : vérifier que le lien fonctionne."
+   "note": "Le 01/01/2027, le PDF n’a pu être lu que par une copie en cache de date inconnue ; son contenu (AINS « contre-indiqués chez la femme enceinte à partir du début du 6ème mois », aspirine à partir de 500 mg/j) concorde avec l’appli, mais le 30/12/2026 l’adresse affichait « Le site des archives de l’ANSM est temporairement indisponible » : vérifier que le lien fonctionne."
   },
   "spf-tabac": {
-   "etat": "inaccessible",
-   "note": "Le 31/12/2026, WebSearch renvoie bien l’adresse, mais la page n’a pas pu être ouverte (erreur du site, trois essais, y compris l’adresse en /index.php/) : chiffres de la carte « Alcool et tabac » (fausse couche ×3, mort in utero +47 %) non revérifiés aujourd’hui."
+   "etat": "a_verifier",
+   "note": "Le 01/01/2027, la page française renvoie une erreur du site (deux adresses essayées) ; sa version anglaise officielle (« what-are-health-consequences-smoking », mise à jour le 15/10/2025) confirme « The risk of miscarriage in early pregnancy is three times higher » et « In utero fetal death (47% increased risk) », comme l’appli : vérifier que le lien français fonctionne."
   }
  }
 }
